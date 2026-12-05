@@ -1,1 +1,147 @@
-hayoyi
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lock Screen - MADE Evolve Sans EVO</title>
+    <style>
+        /* Daftarkan font lokal dengan fallback berurutan (WOFF2 -> WOFF -> OTF) */
+        @font-face {
+            font-family: 'MadeEvolve';
+            src: url('MADE.woff2') format('woff2'),
+                 url('MADE.woff') format('woff'),
+                 url('MADE.otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            font-family: 'MadeEvolve', -apple-system, BlinkMacSystemFont, sans-serif;
+            padding: 20px;
+        }
+
+        .lock-screen {
+            width: 360px;
+            height: 720px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 36px 24px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .status-bar {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        .clock-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .time {
+            font-family: 'MadeEvolve', sans-serif;
+            font-size: 76px;
+            line-height: 1;
+            letter-spacing: 2px;
+        }
+
+        .custom-name {
+            font-family: 'MadeEvolve', sans-serif;
+            font-size: 28px;
+            margin-top: 12px;
+            color: #4cc9f0;
+            letter-spacing: 1px;
+        }
+
+        .date {
+            font-size: 15px;
+            opacity: 0.8;
+            margin-top: 6px;
+        }
+
+        .notifications {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 14px 18px;
+            margin: auto 0;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .notif-header {
+            font-size: 12px;
+            opacity: 0.7;
+            margin-bottom: 4px;
+        }
+
+        .notif-text {
+            font-size: 15px;
+        }
+
+        .footer {
+            text-align: center;
+        }
+
+        .swipe-hint {
+            font-size: 11px;
+            opacity: 0.6;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .home-indicator {
+            width: 120px;
+            height: 4px;
+            background: #ffffff;
+            border-radius: 2px;
+            margin: 12px auto 0;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="lock-screen">
+        <div class="status-bar">
+            <span>07:47</span>
+            <span>4G • 79%</span>
+        </div>
+        
+        <div class="clock-container">
+            <div class="time">07:47</div>
+            <div class="custom-name">Bro kenz</div>
+            <div class="date">Sabtu, 5 Desember</div>
+        </div>
+
+        <div class="notifications">
+            <div class="notif-header">Status Font • Lokal Folder</div>
+            <div class="notif-text">MADE Evolve Sans EVO berhasil dimuat dari folder!</div>
+        </div>
+
+        <div class="footer">
+            <div class="swipe-hint">Usap ke atas untuk membuka</div>
+            <div class="home-indicator"></div>
+        </div>
+    </div>
+</body>
+</html>
